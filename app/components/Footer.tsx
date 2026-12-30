@@ -50,7 +50,7 @@ export default function Footer() {
         <p>
           Built by{' '}
           <a
-            href="https://lucasreydman.xyz/"
+            href="https://lucasreydman.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 font-medium hover:text-white transition-colors"
